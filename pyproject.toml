@@ -1,0 +1,39 @@
+[project]
+name = "skylight-calendar"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies=[
+	"homeassistant"
+]
+
+[tool.ruff]
+exclude = [".venv", ".git", ".tox", "docs", "venv", "bin", "lib", "deps", "build"]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "D"]
+ignore = ["E501",  "E203", "D202", "D203", "D212"]
+extend-ignore = ["E501",  "E203", "D202"]
+
+[tool.ruff.format]
+skip-magic-trailing-comma = false
+docstring-code-format = true
+
+[tool.pytest.ini_options]
+addopts = "-qq --cov=custom_components.skylight_calendar"
+console_output_style = "count"
+
+[tool.coverage.run]
+branch = false
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 100
+
+[dependency-groups]
+dev = [
+    "pytest-homeassistant-custom-component",
+]

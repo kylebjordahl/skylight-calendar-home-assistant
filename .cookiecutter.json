@@ -1,0 +1,13 @@
+{
+  "_checkout": "2021.1.1",
+  "_output_dir": "/Users/kyle/code/skylight-calendar\u2013home-assistant",
+  "_repo_dir": "/Users/kyle/.cookiecutters/cookiecutter-homeassistant-custom-component",
+  "_template": "gh:oncleben31/cookiecutter-homeassistant-custom-component",
+  "class_name_prefix": "SkylightCalendar",
+  "domain_name": "skylight_calendar",
+  "friendly_name": "Skylight Calendar",
+  "github_user": "kylebjordahl",
+  "project_name": "skylight-calendar",
+  "test_suite": "yes",
+  "version": "0.1.0"
+}
